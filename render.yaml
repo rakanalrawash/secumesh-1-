@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: secumesh
+    runtime: node
+    plan: free
+    buildCommand: npm install --no-audit --no-fund
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_SEED
+        sync: false          # type it in the Render dashboard, never in this file
+      - key: APP_KEY
+        generateValue: true  # random secret that encrypts the two-factor secrets in the database

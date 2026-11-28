@@ -1,0 +1,21 @@
+{
+  "name": "secumesh",
+  "version": "1.1.0",
+  "private": true,
+  "description": "SecuMesh - OWASP Top 10:2025 website security scanner",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-guard.js && node test-totp.js && node tests/server.test.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "bcryptjs": "2.4.3",
+    "better-sqlite3": "11.10.0",
+    "express": "4.21.2",
+    "express-rate-limit": "7.5.0",
+    "helmet": "8.0.0"
+  }
+}
